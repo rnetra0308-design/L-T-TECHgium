@@ -32,10 +32,28 @@ cd L-T-TECHgium
 
 Open the project files to review the learning activities and baseline results. Start with the [Week 1 project log](project_log.md) for a summary of the work completed.
 
-## Project Documentation
+## Project Files
 
-- [Week 1 Project Log](project_log.md)
-- [Week 1 Baseline Results](baseline_results.txt)
+- [README.md](README.md) - Project overview and repository guide.
+- [Week 1 Project Log](project_log.md) - Daily activities and learning outcomes.
+- [Week 1 Baseline Results](baseline_results.txt) - Initial knowledge, practical activities, assessment, and next steps.
+- [Command Prompt Screenshot 1](cmd1.jpeg)
+- [Command Prompt Screenshot 2](cmd2.jpeg)
+- [Command Prompt Screenshot 3](cmd3.jpeg)
+
+## Command Prompt Evidence
+
+### Screenshot 1
+
+[![Command Prompt screenshot 1](cmd1.jpeg)](cmd1.jpeg)
+
+### Screenshot 2
+
+[![Command Prompt screenshot 2](cmd2.jpeg)](cmd2.jpeg)
+
+### Screenshot 3
+
+[![Command Prompt screenshot 3](cmd3.jpeg)](cmd3.jpeg)
 
 ## Project Structure
 
