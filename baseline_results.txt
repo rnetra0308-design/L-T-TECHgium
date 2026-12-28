@@ -1,0 +1,59 @@
+# L&T TECHgium – Week 1 Baseline Results
+
+**Student Name:** [Your Name]  
+**Department:** Computer Science and Engineering  
+**Domain:** Emerging Technologies  
+**Week:** 1
+
+## 1. Current Knowledge
+
+- Computer Fundamentals: Basic knowledge
+- Computer Hardware: Basic understanding
+- Operating System: Basic understanding
+- File Management: Basic knowledge
+- Command Line: Beginner level
+- Digital Safety: Basic understanding
+
+## 2. Tools and Environment
+
+- Operating System: Windows
+- Command-Line Tool: Windows Command Prompt
+- Code Editor: Visual Studio Code
+- Version Control: Git and GitHub
+
+## 3. Practical Activities
+
+- Learned basic computer hardware components.
+- Studied operating system fundamentals.
+- Practised file and folder navigation.
+- Used Windows Command Prompt.
+- Practised commands such as DIR, CD, ECHO and TYPE.
+- Created a text file and displayed its contents using Command Prompt.
+
+## 4. Baseline Assessment Results
+
+- Computer fundamentals: Basic level
+- Hardware knowledge: Basic level
+- Operating system knowledge: Basic level
+- Command-line knowledge: Beginner level
+- Digital safety knowledge: [Enter your actual level]
+
+## 5. Challenges and Learning
+
+**Challenges:**
+- Understanding command-line commands.
+- Learning different hardware components.
+- Understanding file and directory navigation.
+
+**Learning:**
+- Improved understanding of computer fundamentals.
+- Learned basic Windows Command Prompt operations.
+- Gained practical experience in creating and viewing text files.
+
+## 6. Next Week's Plan
+
+- Learn IP addresses and DNS.
+- Understand network ports.
+- Study HTTP and HTTPS.
+- Understand client-server communication.
+- Prepare a network fundamentals worksheet.
